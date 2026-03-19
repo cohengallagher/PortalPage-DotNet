@@ -1,0 +1,24 @@
+@model PortalLink
+@{
+    ViewData["Title"] = "Edit Portal Link";
+}
+
+<h1>Edit Portal Link</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="PortalLinkId" />
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label">Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label">Description</label>
+        <input asp-for="Description" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Url" class="form-label">URL</label>
+        <input asp-for="Url" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

@@ -1,0 +1,16 @@
+@model PortalLink
+@{
+    ViewData["Title"] = "Delete Portal Link";
+}
+
+<div class="alert alert-warning mt-4 p-4">
+    <h1>Confirm Deletion</h1>
+    <p>Are you sure you want to delete <strong>@Model.Name</strong>?</p>
+    <p class="text-muted">@Model.Description</p>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="PortalLinkId" />
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
